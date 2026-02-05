@@ -14,5 +14,3 @@ Multimodal large language models (MLLMs) are increasingly adopted in remote sens
 (3) we introduce a domain-tailored dataset **RSHalluShield** (30k QA pairs) for training-friendly mitigation and further propose training-free plug-and-play strategies, including decoding-time logit correction and RS-aware prompting.
 
 Across representative RS-MLLMs, our mitigation improves the hallucination-free rate by up to 21.63 percentage points under a unified protocol, while maintaining competitive performance on downstream RS tasks (RSVQA/RSVG).
-
-![# RSHallu框架图](assets/framework.png)
